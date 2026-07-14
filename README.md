@@ -1,4 +1,4 @@
-# Hi, I'm Eugene / Привіт, я Євген
+# Привіт, я Євген / Hi, I'm Eugene
 
 [🇺🇦 Українська версія](#-українська-версія) | [🇬🇧 English version](#-english-version)
 
